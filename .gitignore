@@ -1,0 +1,32 @@
+# Swift build artifacts
+.build/
+Packages/
+Package.resolved
+
+# Swift Package Manager
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Xcode
+DerivedData/
+*.xcworkspace
+*.xcodeproj
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Logs
+*.log
+
+# Temporary files
+*.swp
+*.tmp
+*.temp
+
+# Windows
+Thumbs.db
